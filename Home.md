@@ -18,3 +18,7 @@ Product Owner: Simon
 Team: Manuelle et Darryl
 
 PS: le rôle de Scrum Master va changer chaque sprint entre Celia et Manuelle
+
+## Liens utils
+
+Trello: https://trello.com/b/xaettShY/premier-sprint
