@@ -7,7 +7,7 @@ Le projet consiste en une application mobile qui offrira trois options à son ac
 ## Membres du groupe
 
 Manuelle Ndamtang
-Darryl Bil
+Darryl Bilongo
 Celia Hassaine
 Simon Magnes
 
