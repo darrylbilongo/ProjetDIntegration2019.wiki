@@ -5,11 +5,9 @@ En tant que parent d’enfant(s) appartenant à un mouvement de jeunesse, je veu
 
 En tant que parent d’enfant(s) appartenant à un mouvement de jeunesse, je veux pouvoir être au courant des dispositions prisent par les chefs afin d'être assuré de la sécurité de mon(mes) enfant(s)
 
-En tant que chef d’entreprise, je veux organiser des team buildings originaux et personnalisables rapidement afin de souder mes équipes et ainsi, favoriser une bonne qualité de travail.
-
 En tant qu’animateur, je veux pouvoir organiser des activités ludiques et un voyage rapidement afin d’éviter tout imprévu ou danger pendant ces activités ou voyages.
 
-En tant que client je veux pouvoir m'inscrire et me connecter sur le site web
+1 - En tant que parent et animateur je veux pouvoir m'inscrire et me connecter sur le site web
 
 En tant qu'animateur, Je souhaite que la page d’accueil de mon site web me propose 3 boutons afin de choisir un d'entre eux
 
