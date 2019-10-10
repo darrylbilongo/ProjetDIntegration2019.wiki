@@ -10,7 +10,9 @@ En tant que chef d’entreprise, je veux organiser des team buildings originaux 
 En tant qu’animateur, je veux pouvoir organiser des activités ludiques et un voyage rapidement afin d’éviter tout imprévu ou danger pendant ces activités ou voyages.
 
 En tant que client je veux pouvoir m'inscrire et me connecter sur le site web
+
 En tant qu'animateur, Je souhaite que la page d’accueil de mon site web me propose 3 boutons afin de choisir un d'entre eux
+
 En tant que client, je veux que la page d’accueil de mon application propose 3 grands menus sous forme de boutons afin de pouvoir choisir ce que je veux faire dans l'application
 
 En tant qu'animateur, je veux pouvoir encoder mon listing d'animés afin de gérer mes inscriptions
