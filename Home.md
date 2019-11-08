@@ -10,26 +10,17 @@ Ce projet s’appellera « EasyGame ». Ce jeu de mot met l’accent sur la volo
 
 
 ## Membres du groupe
+* Jean Cornil
+* Darryl Bilongo
+* Manuelle Ndamtang
 
-Manuelle Ndamtang
-Darryl Bilongo
-Celia Hassaine
-Simon Magnes
 
 ## Rôles des membres
-
-Scrum Master: Celia
-Product Owner: Simon
-Team: Manuelle et Darryl
+* Scrum Master: Manuelle 
+* Product Owner: Darryl
+* Team: Jean, Manuelle et Darryl
 
 PS: le rôle de Scrum Master va changer chaque sprint entre Celia et Manuelle
 
 ## Technologies utilisées
-
 Nous retrouvons un mélange varié de technologies : l’électronique sera présente au niveau des émetteurs GPS, le développement mobile nous servira de support du projet, une base de données servira lors du jeu afin de garder les scores en mémoires et de les exploiter si besoin est.
-
-## Liens utils
-
-Trello: https://trello.com/b/xaettShY/premier-sprint
-
-***
