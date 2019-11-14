@@ -1,9 +1,9 @@
-## Outils utilisés
+# Outils utilisés
 Une API a été mise en place, fonctionnant autant pour l'application mobile que pour l'application web. Ici vous trouverez un brève description de chacune des fonctionnalités offertes par cet API.
 Vue que nos applications fonctionnent en React et React-Native, il nous parut avantageux d'utiliser _NodeJs_, _Express_ avec _MongoDb_ pour notre base de données. La possibilité de faire de l'Orienté-Objet dans la base de données, grâce à des services tels que _Mongoose_ est l'une des raisons qui nous a poussé à faire ce choix.
 Pour l'instant, notre api renvoit des données sous forme JSON. 
 
-##  Fonctionnement de l'api
+#  Fonctionnement de l'api
 Notre api est actuellement en cours de developpement. Il ecoute sur le port 5000 à l'url du site de [easygame](http://easygame.funndeh.com).
 
 ### Avis aux disclaimers:
