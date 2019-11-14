@@ -16,7 +16,7 @@ http:easygame.funndeh.com:5000/api/ + REQUEST
 ```
 avec REQUEST la requête qu'on désire.
 
-##Requête possibles
+## Requête possibles
 ### login
 il est possible de se logger à l'application avec une requête de type POST avec un comme une donnée en paramètre ayant pour pour format:
 ```javascript
