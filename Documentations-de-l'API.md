@@ -10,4 +10,7 @@ Notre api est actuellement en cours de developpement. Il ecoute sur le port 5000
 Il est vrai qu'il n'est pas conseillé de laisser écouter l'api sur un port spécifique. Pour l'instant nous n'avons pas de solutions alternatives. Comme dit précédemment, notre api est en cours de développement. Donc vous allez devoir vous contenter de ceci.
 
 Si on revient sur ce qui a été dit avant, pour appeler notre api il faudra utiliser cette syntaxe: 
-´http:easygame.funndeh.com:5000/api/´ + REQUEST
+```bash
+http:easygame.funndeh.com:5000/api/ + REQUEST 
+```
+avec REQUEST la requête qu'on désire.
