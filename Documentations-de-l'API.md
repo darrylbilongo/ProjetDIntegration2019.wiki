@@ -14,18 +14,49 @@ Si on revient sur ce qui a été dit avant, pour appeler notre api il faudra uti
 ```bash
 http:easygame.funndeh.com:5000/api/ + REQUEST 
 ```
-avec REQUEST la requête qu'on désire.
+avec **_REQUEST_** la requête qu'on désire.
 
 ## Requête possibles
+### users
+Il est possible de lister tous les utilisateurs existants dans la base de données grâce à l'url avec une requête de type GET
+```bash
+http:easygame.funndeh.com:5000/api/users
+```
+
 ### login
 il est possible de se logger à l'application avec une requête de type POST avec un comme une donnée en paramètre ayant pour pour format:
 ```javascript
 {
-   email: mailUtilisateur,
-   motDePasse: passwordUtilisateur
+   email: userMail,
+   motDePasse: userPassword
 }
 ```
 Evidemment, l'url de notre api dans ce cas sera:
 ```bash
 http:easygame.funndeh.com:5000/api/users/login
 ```
+
+### register
+Pour enregister un utilisateur dans la base de données, nous avons besoin d'une requête de type POST avec comme paramètre des données de cette forme:
+```javascript
+{
+   nomUtilisateur : userNomUtilisateur,
+   nom : userNom,
+   prenom : userPrenom,
+   email : userEmail,
+   motDePasse : userMotDePasse,
+   dateNaissance : userDateNaissance,
+   estSupprime : false,
+   totem : usertotem,
+   fonction : 'animateur'
+}
+```
+Comme vous pouvez constater, dans nos applications uniquement les animateurs ont droit à la création du compte par eux-même par l'application.
+
+### :id
+Chaque utilisateur est caractérisé par un id qui lui est propre et qui est générée de manière automatique. Une api a été mise an place pour les requêtes consistant à avoir les données de l'utilisateur ne connaissant que son id.
+Ainsi une requête de type POST avec pour données, l'id de l'utilisateur est possible par la syntaxe:
+```bash
+http:easygame.funndeh.com:5000/api/users/userId
+```
+
