@@ -1,4 +1,4 @@
-# Les User Stories
+_Les User Stories_ (par ordre de priorité)
 
 * En tant qu'animateur, je veux pouvoir m'inscrire via l'application mobile
 
