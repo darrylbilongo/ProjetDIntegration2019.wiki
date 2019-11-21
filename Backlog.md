@@ -1,12 +1,12 @@
 _Les User Stories_ (par ordre de priorité)
 
-* En tant qu'animateur, je veux pouvoir m'inscrire via l'application mobile
+*** En tant qu'animateur, je veux pouvoir m'inscrire via l'application mobile**
 
-* En tant qu'animateur, je veux pouvoir m'inscrire via l'application Web
+*** En tant qu'animateur, je veux pouvoir m'inscrire via l'application Web**
 
-* En tant qu'animateur, je veux pouvoir me connecter à l'application mobile
+*** En tant qu'animateur, je veux pouvoir me connecter à l'application mobile**
 
-* En tant qu'animateur, je veux pouvoir me connecter à l'application Web
+*** En tant qu'animateur, je veux pouvoir me connecter à l'application Web**
 
 * En tant qu’administrateur du site, je veux être le seul à pouvoir modifier des informations administratives afin de sécuriser les informations partagées aux autres utilisateurs.
 
@@ -22,7 +22,7 @@ _Les User Stories_ (par ordre de priorité)
 
 * En tant que parent d’enfant(s) appartenant à un mouvement de jeunesse, je veux pouvoir être au courant des dispositions prisent par les chefs afin d'être assuré de la sécurité de mon(mes) enfant(s)
 
-* En tant que utilisateur, je veux avoir un logo pour mon application
+*** En tant que utilisateur, je veux avoir un logo pour mon application**
 
 
 
