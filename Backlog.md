@@ -8,7 +8,7 @@ _Les User Stories_ (par ordre de priorité)
 
 * **En tant qu'animateur, je veux pouvoir me connecter à l'application Web**
 
-* *En tant qu’administrateur du site, je veux être le seul à pouvoir modifier des informations administratives afin de sécuriser les informations partagées aux autres utilisateurs*.
+* **En tant qu’administrateur du site, je veux être le seul à pouvoir modifier des informations administratives afin de sécuriser les informations partagées aux autres utilisateurs**.
 
 * En tant qu’animateur, je veux une interface gps avec un tracker afin de savoir où se trouvent  mes animés à n’importe quel moment. 
 
