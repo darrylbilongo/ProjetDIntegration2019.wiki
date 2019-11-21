@@ -1,11 +1,12 @@
 # Les User Stories
 
 
-En tant que parent d’enfant(s) appartenant à un mouvement de jeunesse, je veux pouvoir être au courant des activités prises par les chefs afin d’être assuré de la sécurité de mon(mes) enfant(s).
+1. En tant que parent d’enfant(s) appartenant à un mouvement de jeunesse, je veux pouvoir être au courant des activités prises par les chefs afin d’être assuré de la sécurité de mon(mes) enfant(s).
 
-En tant que parent d’enfant(s) appartenant à un mouvement de jeunesse, je veux pouvoir être au courant des dispositions prisent par les chefs afin d'être assuré de la sécurité de mon(mes) enfant(s)
+2. En tant que parent d’enfant(s) appartenant à un mouvement de jeunesse, je veux pouvoir être au courant des dispositions prisent par les chefs afin d'être assuré de la sécurité de mon(mes) enfant(s)
 
-En tant qu’animateur, je veux pouvoir organiser des activités ludiques et un voyage rapidement afin d’éviter tout imprévu ou danger pendant ces activités ou voyages.
+3. En tant qu’animateur, je veux pouvoir organiser des activités ludiques et un voyage rapidement afin d’éviter tout imprévu ou danger pendant ces activités ou voyages.
+
 
 1 - En tant que parent et animateur je veux pouvoir m'inscrire et me connecter sur le site web
 
