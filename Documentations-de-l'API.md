@@ -16,8 +16,11 @@ http:easygame.funndeh.com:5000/api/ + REQUEST
 ```
 avec **_REQUEST_** la requête qu'on désire.
 
-## Requête possibles
-### users
+# Requête possibles
+
+## Pour le modèle Utilisateur
+
+### users / (racine)
 Il est possible de lister tous les utilisateurs existants dans la base de données grâce à l'URL avec une requête de type GET
 ```bash
 http:easygame.funndeh.com:5000/api/users
@@ -42,15 +45,14 @@ Comme réponse, vous allez obtenir un objet ayant uniquement une clé message et
 Pour enregister un utilisateur dans la base de données, nous avons besoin d'une requête de type POST avec comme paramètre des données de cette forme:
 ```javascript
 {
-   nomUtilisateur : userNomUtilisateur,
-   nom : userNom,
-   prenom : userPrenom,
-   email : userEmail,
-   motDePasse : userMotDePasse,
-   dateNaissance : userDateNaissance,
-   estSupprime : false,
-   totem : usertotem,
-   fonction : 'animateur'
+  nom : userNom,
+  prenom : userPrenom,
+  email : userEmail,
+  motDePasse : userMotDePasse,
+  dateNaissance : userDateNaissance,
+  fonction : userFonction,
+  idAnimateur: userIdAnimateur /*Email de l'animateur*/
+
 }
 ```
 Une chose intéressante à souligner dans nos applications, est que seuls les animateurs ont droit à la création d'un compte. Comme réponse vous obtiendrez un objet constitué d'une clé, *message* informant si oui ou non le nouveau utilisateur a été enregistré. 
@@ -66,5 +68,20 @@ Sur base du token obtenu en login, il est possible d'obtenir l'id de l'utilisate
 Vous obtiendrez un objet contenant toutes les coordonnées correspondant au profil de l'utilisateur(*clés possible: __id, nom, prenom, nomUtilisateur...*).
 
 ### :id (DELETE)
-Nous pouvons supprimer un utilisateur de manière totale de la base de données 
+Nous pouvons supprimer un utilisateur de manière totale de la base de données à travers une requête de type *DELETE*
+```bash
+http:easygame.funndeh.com:5000/api/users/userId
+```
+avec userId comme l'id de l'utilisateur.
 
+## Modèle Positions
+
+### positions / (racine)
+Pour visiter toutes les données enregistrées dans la base de données, une requête de type *GET* vers le lien. 
+
+```bash
+http:easygame.funndeh.com:5000/api/positions
+```
+
+### /add
+Pour ajouter une position GPS, on va devoir l'encoder à travers une requête de type *POST*.  
