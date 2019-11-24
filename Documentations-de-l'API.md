@@ -74,6 +74,38 @@ http:easygame.funndeh.com:5000/api/users/userId
 ```
 avec userId comme l'id de l'utilisateur.
 
+## Modèle Devices
+
+### devices / (racine)
+Cette requête de type *GET* permettant de lister tous les divices ainsi que leurs propriétaires.
+```bash
+http:easygame.funndeh.com:5000/api/devices
+```
+
+###  add
+Cette requête de type *POST* permet d'ajouter un device et de l'attribuer à un animateur. La syntaxe est la suivante:
+```bash
+http:easygame.funndeh.com:5000/api/devices/add
+```
+Avec les données en paramètres de cette forme:
+```javascript
+{
+   nom: userNom,
+   proprietaire : userEmail / :+1: attention de l'animateur
+}
+```
+
+### getDevices
+Pour recevoir une liste de tous les devices appartenant à un animateur, on devra faire une requête de type *GET*, dont la syntaxe est la suivante: 
+```bash
+http:easygame.funndeh.com:5000/api/devices/getDevices
+```
+avec comme paramètre le mail de l'animateur:
+```javscript
+http:easygame.funndeh.com:5000/api/devices/getDevices
+```
+
+
 ## Modèle Positions
 
 ### positions / (racine)
