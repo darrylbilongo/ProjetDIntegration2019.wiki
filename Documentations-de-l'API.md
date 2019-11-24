@@ -89,7 +89,7 @@ http:easygame.funndeh.com:5000/api/devices/add
 Avec les données en paramètres de cette forme:
 ```javascript
 {
-   nom: userNom,
+   nom: deviceNom,
    proprietaire : userEmail // attention de l'animateur
 }
 ```
