@@ -51,8 +51,7 @@ Pour enregister un utilisateur dans la base de données, nous avons besoin d'une
   motDePasse : userMotDePasse,
   dateNaissance : userDateNaissance,
   fonction : userFonction,
-  idAnimateur: userIdAnimateur /*Email de l'animateur*/
-
+  idAnimateur: userIdAnimateur //Email de l'animateur
 }
 ```
 Une chose intéressante à souligner dans nos applications, est que seuls les animateurs ont droit à la création d'un compte. Comme réponse vous obtiendrez un objet constitué d'une clé, *message* informant si oui ou non le nouveau utilisateur a été enregistré. 
@@ -91,7 +90,7 @@ Avec les données en paramètres de cette forme:
 ```javascript
 {
    nom: userNom,
-   proprietaire : userEmail / :+1: attention de l'animateur
+   proprietaire : userEmail // attention de l'animateur
 }
 ```
 
@@ -102,7 +101,9 @@ http:easygame.funndeh.com:5000/api/devices/getDevices
 ```
 avec comme paramètre le mail de l'animateur:
 ```javscript
-http:easygame.funndeh.com:5000/api/devices/getDevices
+{
+  proprietaire: mailAnimateur
+}
 ```
 
 
