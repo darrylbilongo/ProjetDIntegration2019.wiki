@@ -4,7 +4,7 @@ Nous sommes connectés au réseau TTN(The Things Network) qui est opensource et 
 Notre module GPS est constitué d'un traqueur GPS et d'un routeur.
 
 ### Traqueur GPS
-Le traqueur GPS est formé d'une carte Arduino UNO et d'un Lora/GPS Shield Dragino.
+Le traqueur GPS est formé d'une carte *Arduino UNO* et d'un *Lora/GPS Shield Dragino*.
  ![Traqueur GPS](http://wiki.dragino.com/images/2/2c/Lora_GPS_Shield_with_arduino.jpg)
 Il émet des ondes sur 868.1Mhz suivant la norme européenne pouvant envoyer des données de 256 octests avec CRC(Contrôleur d'erreur). Il comprend également un capteur de température et un indicateur de batterie basse, fonctions qui n'ont été exploité dans ce projet. 
 
