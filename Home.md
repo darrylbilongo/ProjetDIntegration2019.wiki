@@ -20,7 +20,6 @@ Ce projet s’appellera « EasyGame ». Ce jeu de mot met l’accent sur la volo
 * Product Owner: Darryl
 * Team: Jean, Manuelle et Darryl
 
-PS: le rôle de Scrum Master va changer chaque sprint entre Celia et Manuelle
 
 ## Technologies utilisées
 Nous retrouvons un mélange varié de technologies : l’électronique sera présente au niveau des émetteurs GPS, le développement mobile nous servira de support du projet, une base de données servira lors du jeu afin de garder les scores en mémoires et de les exploiter si besoin est.
