@@ -13,7 +13,3 @@ Pour le prototypage, il fallait trouver des modules respectant notre budget, fon
 ![LG01-N](https://wiki.dragino.com/images/thumb/9/95/LG01_t1.jpg/900px-LG01_t1.jpg)
 Il présente que des fonctionnalités basiques, il est impossible de le configurer en tant serveur dans un réseau Lorawan. En plus, il est déconseillé de l'utiliser pour un réseau Lorawan n'allant pas sur de grande distance(1~300m) sans obstacles.
 Dans notre projet, il va juste se contenter d'envoyer et recevoir des données: fonctions basiques du routeur jusqu'ici. Il est *single channel* c'est-à-dire qu'il est limité en terme d'envoie et de reception de données sur un seul device.
-
-## Idée pouvant être implémenté en cas générale
-Comme précisé bien avant, l'idée est d'avoir un routeur avec plus de capacités et surtout de fonctionnalités, qui pourraient recevoir des données sur de longues distance. Nous pourrons par exemple utiliser le *LPS8 Indoor LoRaWAN Gateway* qui permet aux utilisateurs d'envoyer des données sur des distances allant de 1 à 1000m sur de faibles à longs débits. Il fournit 10 chemins de modulations en parallèles. Donc pour chaque device, on peut également personnaliser les bandes de fréquences à utiliser dans son propre réseau LoRa.
-![LPS8](https://www.dragino.com/media/k2/galleries/148/LPS8-10.jpg)
