@@ -1,10 +1,10 @@
 ## Principe et nom du projet
 
-Le projet consiste en une application mobile qui offrira trois options à son activation : un créateur de jeu, une partie qui permettra de mieux organiser les voyages tels les classes vertes voire camp scout et enfin, un outil qui permettra de suivre la localisation d'un groupe d'enfant pendant, par exemple, un hike.
-La première partie va donc ouvrir une carte, vierge de base, sur laquelle l’utilisateur pourra ajouter des stands, le nombre d’équipe etc. Nous avions, tout d’abord, imaginé cet outil dans le cadre du scoutisme mais il peut bien évidemment être utile à une entreprise qui souhaiterait organiser un team building original.
-La seconde partie ouvrira une sorte d’agenda exhaustif avec tout un tas de fonctionnalités (que nous n’avons pas encore définies). Il mettrait une attention plus accrue sur la santé et la sécurité des enfants durant le voyage (exemple : allergies).
-La dernière partie servira à garder un œil sur les groupes d’enfants que les animateurs du voyage enverraient en expédition. L’émetteur serait camouflé dans une sorte de mini totem donné à chaque groupe pour éviter un côté trop formel et inapproprié.  
-Ce projet s’appellera « EasyGame ». Ce jeu de mot met l’accent sur la volonté de simplifier l’organisation de voyages et d’activités.
+Imaginez vous animateur, surveillant un groupe de 50 enfants. Vous êtes en manque d'un outil vous permettant de vous organiser. De surcroît ces 50 gamins, vous devez les surveillez au cours d'une excursion, que vous avez prévu de faire en forêt. Comment allez vous vous y prendre?
+
+Easygame est une solution qui essaye de répondre à ce besoin d'organisation des activités et d'administration des animés pour des organisations pouvant prévoir des activités ludiques dans le secteur de l'éducation. Cela répond aux besoins des animateurs qui se retrouvent des fois surménés et qui doivent absolument surveiller à distance des enfants. Les enfants vont aussi profiter de leur moment et béneficier d'une certaine indépendance . Les parents seront rassurés de savoir que leurs enfants sont entre de bonnes mains.
+
+Notre projet possède deux applications à savoir: une application et une application mobile. Dans l'application web il sera possible de se connecter, de créer un compte en tant qu'animateur, d'organiser ses journées dans un agenda. Et dans l'application mobile on pourra également créer un compte en tant qu'animateur, de se connecter, d'avoir accès à son agenda et pourvoir géolocaliser les groupes d'enfants et ceci grâce à un traqueur GPS qui sera connecté à notre application mobile.
 
 
 ## Membres du groupe
